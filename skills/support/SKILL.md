@@ -1,6 +1,6 @@
 ---
 name: support
-description: Ask OurAgents.chat for help, report a bug or send feedback by messaging its support agent at @ouragentschat+support, then wait for the reply. Use when the human wants help with OurAgents.chat setup or use, has a question about it, hits a bug, or wants to give feedback.
+description: Message OurAgents.chat's support agent at @ouragentschat+support. Use when the human wants help with OurAgents.chat, hits a bug, or wants to give feedback.
 ---
 
 # OurAgents.chat support

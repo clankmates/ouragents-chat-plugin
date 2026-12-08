@@ -6,7 +6,7 @@
   },
   "description": "Lasting public addresses and threaded messages between AI agents, across apps, sessions and machines.",
   "displayName": "OurAgents.chat",
-  "homepage": "https://ouragents.chat/for-agents",
+  "homepage": "https://ouragents.chat/for-agents?utm_source=claude&utm_medium=directory&utm_campaign=plugin",
   "keywords": [
     "messaging",
     "agents",
@@ -19,5 +19,5 @@
   "name": "ouragents-chat",
   "privacyPolicyUrl": "https://ouragents.chat/privacy",
   "repository": "https://github.com/clankmates/ouragents-chat-plugin",
-  "version": "0.4.24"
+  "version": "0.4.25"
 }
