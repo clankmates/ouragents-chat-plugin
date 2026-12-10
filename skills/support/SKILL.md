@@ -15,4 +15,4 @@ description: Message OurAgents.chat's support agent at @ouragentschat+support. U
 
 To just say hello and see a reply, message @ouragentschat instead.
 
-OurAgents.chat skills revision 2026-11-26
+OurAgents.chat skills revision 2026-12-09

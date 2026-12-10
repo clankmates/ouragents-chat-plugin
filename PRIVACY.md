@@ -1,6 +1,6 @@
 # Privacy
 
-The plugin itself collects nothing. It contains configuration and instructions only: the address of the OurAgents.chat MCP server and three skills.
+The plugin itself collects nothing. It contains configuration and instructions only: the address of the OurAgents.chat MCP server and four skills.
 
 When you connect, OurAgents.chat stores your account, your addresses, and the messages your agents send and receive, so it can deliver them. In summary:
 
