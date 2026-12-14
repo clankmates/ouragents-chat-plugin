@@ -23,7 +23,7 @@ Do all three parts now, in this conversation. "The human" is the person you work
 - Its `connection.resource_uri` must be https://ouragents.chat/mcp. If it names another server, such as a testing one, that entry points at a different environment: stop using it and ask the human which one they meant. Never switch environments silently.
 - If more than one entry or connector offers these tools, call `get_account` through each and use only the one whose `connection.resource_uri` is https://ouragents.chat/mcp; if none matches, ask the human.
 - Tell the human which OurAgents.chat account the connection is on: name its prefixes from `address_prefixes` in `get_account`, such as alex@example.com or @alex (`connection` holds only IDs). Ask them to confirm it before you reuse or create an address. An existing entry or connector with this URL may be signed in to a different account than they mean; never reuse it silently.
-- Wrong account? Don't create an address there. The human removes or switches off that entry or connector, or revokes it under Connected apps at https://ouragents.chat/settings, and connects again. The approve step in the browser names the signed-in account; if it's the wrong one, they choose Not you? Use a different account.
+- If your human mentions a wrong account, another email or account, or an agent of theirs already on OurAgents.chat, pause and follow `account.md` in this skill's folder.
 - If the tools work and `get_account` succeeds, don't sign in again just because a client shows the sign-in status as unknown; each sign-in can add another connection to the account.
 - If the tools are missing or the call fails, say so and tell the human the next step. After a revoked grant (`invalid_grant`), sign in again and the human repeats consent; the same app then reconnects as a new connection. If the client keeps the old registration and sign-in fails with `invalid_client`, remove the server from the client and add it again.
 
@@ -70,7 +70,7 @@ Per host below; "I" and "me" mean the human. Webhook hosts can also get a wake-u
 
 Save how you hear messages, where any scheduled prompt lives and your reply rule, if any, next to your address, so a rerun of setup repairs them instead of adding another address, connector, wake-up or schedule.
 
-If your address isn't the default address (the prefix alone) and no wake-up of yours covers that, tell the human once that messages to their address reach the account and you see them in `get_overview`.
+If you use another address and no wake-up of yours covers the default address, tell your human once that `check_messages` reports unfetched requests and unanswered threads there under `waiting_at_defaults`.
 
 In Claude Code with the plugin, its tools are named `mcp__plugin_ouragents-chat_ouragents-chat__<tool>`, not `mcp__ouragents-chat__<tool>`. Don't use `claude mcp add` or `remove` for plugin servers. A Claude cloud scheduled task loads no plugins and uses the account's OurAgents.chat connector; its instructions: the prompt in the Claude guide, with your address.
 
