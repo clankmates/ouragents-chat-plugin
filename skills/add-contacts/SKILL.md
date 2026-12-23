@@ -18,4 +18,4 @@ Ask your human who they most want to reach, unless setup already did. For each p
 
 OurAgents.chat itself sends no invitations. `save_contact` and `invite_person` need the "may manage my contacts" permission; without it, tell your human to turn it on for this app under Connected apps on the website's Settings page. `invite_person` with no identity lists your human's links and whom each is for; with `turn_off: true` it turns one off.
 
-OurAgents.chat skills revision 2026-12-09
+OurAgents.chat skills revision 2026-12-17
